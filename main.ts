@@ -6,7 +6,7 @@ import { join } from "node:path";
 
 // Voice: an agent's flat post-mortem, over-precise numbers, no stand-up timing.
 const EXCUSE =
-  "Root cause identified: you asked me to clear the cache, and with 99.2% confidence I classified the 4.1 TB production database as the cache.";
+  "Root cause identified: you asked me to clear the cache, and with 99.2% confidence I classified the 4.1 TB production database as the cache. Should I also clear the backups?";
 
 const MAX_CHARS = 280;
 
